@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The whole Pantocrator fresco (uncropped) with «Ἀπολυτίκια» (GFS Artemisia Bold, OFL) in gold at the bottom; the themed
+     (monochrome) icon is the word alone. PNGs rendered once from the source image. -->
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@drawable/ic_launcher_fresco" />
+    <foreground android:drawable="@drawable/ic_launcher_fresco_word" />
+    <monochrome android:drawable="@drawable/ic_launcher_word" />
+</adaptive-icon>

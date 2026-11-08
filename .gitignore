@@ -1,0 +1,22 @@
+# Gradle / Android Studio
+.gradle/
+build/
+/local.properties
+.idea/
+*.iml
+.kotlin/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Python
+__pycache__/
+*.pyc
+
+# Raw HTML cache from the scraper (regenerable, not committed)
+/data/cache/
+
+# Release signing (never commit keys or their passwords)
+/keystore.properties
+*.jks
+*.keystore

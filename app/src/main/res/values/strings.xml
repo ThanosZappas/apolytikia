@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Απολυτίκια</string>
+    <string name="tab_today">Σήμερα</string>
+    <string name="tab_calendar">Ημερολόγιο</string>
+    <string name="tab_settings">Ρυθμίσεις</string>
+    <string name="back_to_today">Σήμερα</string>
+    <string name="loading">Φόρτωση…</string>
+    <string name="no_data_for_year">Δεν υπάρχουν δεδομένα για το %1$d. Ενημερώστε την εφαρμογή.</string>
+    <string name="no_hymn_for_day">Δεν υπάρχει απολυτίκιο για αυτή την ημέρα.</string>
+    <string name="fewer_hymns">Απόκρυψη</string>
+    <string name="widget_description">Το απολυτίκιο της ημέρας</string>
+    <string name="widget_large_label">Απολυτίκιο (μεγάλο)</string>
+    <string name="widget_large_description">Το απολυτίκιο της ημέρας, μεγάλο μέγεθος</string>
+    <plurals name="more_hymns">
+        <item quantity="one">Ακόμη %1$d απολυτίκιο</item>
+        <item quantity="other">Ακόμη %1$d απολυτίκια</item>
+    </plurals>
+</resources>

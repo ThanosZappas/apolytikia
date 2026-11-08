@@ -1,0 +1,169 @@
+date	order	field	kind	changed	before	after	detail
+2026-01-02	0	text	nfc	True			U+0387→U+00B7 ×1
+2026-01-02	1	text	nfc	True			U+0387→U+00B7 ×2
+2026-01-03	0	text	nfc	True			U+0387→U+00B7 ×1
+2026-01-03	1	text	nfc	True			U+1FD3→U+0390 ×1
+2026-01-04	0	text	nfc	True			U+0387→U+00B7 ×3
+2026-01-05	0	text	nfc	True			U+0387→U+00B7 ×2
+2026-01-05	1	text	nfc	True			U+0387→U+00B7 ×2
+2026-01-06	0	text	nfc	True			U+0387→U+00B7 ×2
+2026-01-07	0	text	nfc	True			U+0387→U+00B7 ×3
+2026-01-15	1	text	nfc	True			U+0387→U+00B7 ×3
+2026-01-16	0	text	nfc	True			U+0387→U+00B7 ×2
+2026-01-17	0	text	nfc	True			U+0387→U+00B7 ×1
+2026-01-17	1	text	nfc	True			U+0387→U+00B7 ×2
+2026-01-18	0	text	nfc	True			U+0387→U+00B7 ×1
+2026-01-18	1	toneLine	nfc	True			U+1FFD→U+00B4 ×1
+2026-01-18	1	text	nfc	True			U+0387→U+00B7 ×2
+2026-01-20	0	text	nfc	True			U+0387→U+00B7 ×1
+2026-01-25	0	text	nfc	True			U+0387→U+00B7 ×1
+2026-01-30	0	text	nfc	True			U+0387→U+00B7 ×1
+2026-02-07	0	text	lookalike-fixed	True	Tῷ	Τῷ	U+0054 U+1FF7 → U+03A4 U+1FF7
+2026-02-10	0	text	nfc	True			U+0387→U+00B7 ×1
+2026-02-13	0	text	nfc	True			U+0387→U+00B7 ×1, U+1F7D→U+03CE ×1
+2026-02-17	0	text	nfc	True			U+0387→U+00B7 ×1
+2026-02-21	0	toneLine	nfc	True			U+1F77→U+03AF ×2
+2026-02-24	0	text	nfc	True			U+0387→U+00B7 ×1
+2026-03-11	0	text	nfc	True			U+0387→U+00B7 ×1, U+1F75→U+03AE ×1
+2026-03-14	0	text	nfc	True			U+0387→U+00B7 ×2, U+1F7D→U+03CE ×1
+2026-03-16	0	text	lookalike-fixed	True	Tῆς	Τῆς	U+0054 U+1FC6 U+03C2 → U+03A4 U+1FC6 U+03C2
+2026-03-17	0	text	nfc	True			U+0387→U+00B7 ×1
+2026-03-19	0	text	nfc	True			U+0387→U+00B7 ×1
+2026-03-19	0	text	lookalike-fixed	True	Tὴν	Τὴν	U+0054 U+1F74 U+03BD → U+03A4 U+1F74 U+03BD
+2026-03-20	0	text	nfc	True			U+0387→U+00B7 ×1
+2026-03-24	0	text	nfc	True			U+0387→U+00B7 ×1
+2026-03-25	0	text	nfc	True			U+0387→U+00B7 ×2
+2026-04-04	0	text	nfc	True			U+0387→U+00B7 ×2
+2026-04-05	0	text	nfc	True			U+0387→U+00B7 ×1
+2026-04-06	0	text	nfc	True			U+0387→U+00B7 ×1, U+1F71→U+03AC ×6, U+1F73→U+03AD ×3, U+1F75→U+03AE ×4, U+1F77→U+03AF ×2, U+1F79→U+03CC ×3
+2026-04-07	0	text	nfc	True			U+0387→U+00B7 ×1, U+1F71→U+03AC ×6, U+1F73→U+03AD ×3, U+1F75→U+03AE ×4, U+1F77→U+03AF ×2, U+1F79→U+03CC ×3
+2026-04-08	0	text	nfc	True			U+0387→U+00B7 ×1, U+1F71→U+03AC ×6, U+1F73→U+03AD ×3, U+1F75→U+03AE ×4, U+1F77→U+03AF ×2, U+1F79→U+03CC ×3
+2026-04-09	0	text	nfc	True			U+1F71→U+03AC ×5, U+1F73→U+03AD ×1, U+1F75→U+03AE ×3, U+1F77→U+03AF ×7, U+1F79→U+03CC ×6, U+1F7B→U+03CD ×2
+2026-04-10	0	text	nfc	True			U+1F71→U+03AC ×5, U+1F73→U+03AD ×1, U+1F75→U+03AE ×3, U+1F77→U+03AF ×7, U+1F79→U+03CC ×6, U+1F7B→U+03CD ×2
+2026-04-11	0	text	nfc	True			U+1F73→U+03AD ×1, U+1F75→U+03AE ×4, U+1F79→U+03CC ×2, U+1F7B→U+03CD ×2, U+1F7D→U+03CE ×1
+2026-04-11	1	text	nfc	True			U+0387→U+00B7 ×1
+2026-04-12	0	text	nfc	True			U+1F71→U+03AC ×3, U+1F73→U+03AD ×1, U+1F75→U+03AE ×2
+2026-04-12	2	toneLine	nfc	True			U+1F71→U+03AC ×1, U+1F79→U+03CC ×2
+2026-04-12	2	text	nfc	True			U+1F71→U+03AC ×6, U+1F73→U+03AD ×1, U+1F75→U+03AE ×3, U+1F77→U+03AF ×6, U+1F79→U+03CC ×7, U+1F7B→U+03CD ×3, U+1F7D→U+03CE ×1
+2026-04-13	1	text	nfc	True			U+0387→U+00B7 ×2
+2026-04-17	1	text	nfc	True			U+0387→U+00B7 ×1
+2026-04-17	1	text	lookalike-fixed	True	αρυoμένοι	αρυομένοι	U+03B1 U+03C1 U+03C5 U+006F U+03BC U+03AD U+03BD U+03BF U+03B9 → U+03B1 U+03C1 U+03C5 U+03BF U+03BC U+03AD U+03BD U+03BF U+03B9
+2026-04-19	0	text	nfc	True			U+1F71→U+03AC ×3, U+1F73→U+03AD ×5, U+1F75→U+03AE ×1, U+1F77→U+03AF ×1, U+1F79→U+03CC ×1
+2026-04-27	0	text	nfc	True			U+0387→U+00B7 ×1
+2026-05-02	0	text	nfc	True			U+0387→U+00B7 ×2
+2026-05-03	2	text	nfc	True			U+0387→U+00B7 ×1
+2026-05-05	1	text	nfc	True			U+0387→U+00B7 ×2
+2026-05-07	0	text	nfc	True			U+0387→U+00B7 ×1, U+1F71→U+03AC ×6, U+1F73→U+03AD ×1, U+1F77→U+03AF ×1, U+1F79→U+03CC ×2, U+1F7B→U+03CD ×3
+2026-05-09	1	text	nfc	True			U+0387→U+00B7 ×2
+2026-05-13	0	text	nfc	True			U+0387→U+00B7 ×2
+2026-05-14	0	text	nfc	True			U+0387→U+00B7 ×2
+2026-05-15	1	toneLine	nfc	True			U+1FFD→U+00B4 ×1
+2026-05-21	0	text	nfc	True			U+0387→U+00B7 ×1
+2026-05-22	0	text	nfc	True			U+0387→U+00B7 ×1
+2026-05-23	0	text	nfc	True			U+0387→U+00B7 ×2
+2026-05-28	0	text	nfc	True			U+0387→U+00B7 ×2
+2026-05-29	0	text	nfc	True			U+0387→U+00B7 ×1
+2026-05-30	0	text	nfc	True			U+0387→U+00B7 ×1
+2026-05-31	0	text	nfc	True			U+0387→U+00B7 ×1, U+1F71→U+03AC ×1, U+1F73→U+03AD ×2, U+1F77→U+03AF ×1, U+1F79→U+03CC ×2, U+1F7B→U+03CD ×1
+2026-05-31	1	text	nfc	True			U+0387→U+00B7 ×2
+2026-06-15	1	toneLine	nfc	True			U+1FFD→U+00B4 ×1
+2026-06-15	1	text	nfc	True			U+0387→U+00B7 ×2
+2026-06-15	2	text	nfc	True			U+0387→U+00B7 ×2
+2026-06-26	0	text	nfc	True			U+0387→U+00B7 ×2
+2026-06-30	0	toneLine	nfc	True			U+1FFD→U+00B4 ×1
+2026-07-05	0	text	nfc	True			U+0387→U+00B7 ×2
+2026-07-12	1	text	nfc	True			U+1FD3→U+0390 ×1
+2026-07-26	0	text	nfc	True			U+0387→U+00B7 ×1
+2026-07-31	0	text	nfc	True			U+0387→U+00B7 ×1
+2026-08-06	0	text	nfc	True			U+1FD3→U+0390 ×1
+2026-08-13	0	text	nfc	True			U+1FD3→U+0390 ×1
+2026-08-15	0	text	nfc	True			U+0387→U+00B7 ×1
+2026-08-18	1	text	nfc	True			U+0387→U+00B7 ×1
+2026-08-19	0	text	lookalike-fixed	True	δυvαστεία	δυναστεία	U+03B4 U+03C5 U+0076 U+03B1 U+03C3 U+03C4 U+03B5 U+03AF U+03B1 → U+03B4 U+03C5 U+03BD U+03B1 U+03C3 U+03C4 U+03B5 U+03AF U+03B1
+2026-08-27	0	toneLine	nfc	True			U+1F71→U+03AC ×1
+2026-08-27	0	text	nfc	True			U+0387→U+00B7 ×2
+2026-08-29	0	text	nfc	True			U+0387→U+00B7 ×3
+2026-08-30	0	toneLine	nfc	True			U+1F79→U+03CC ×1, U+1FFD→U+00B4 ×1
+2026-08-31	0	text	lookalike-fixed	True	Zώνην	Ζώνην	U+005A U+03CE U+03BD U+03B7 U+03BD → U+0396 U+03CE U+03BD U+03B7 U+03BD
+2026-09-05	0	text	nfc	True			U+0387→U+00B7 ×1
+2026-09-06	0	text	nfc	True			U+0387→U+00B7 ×1
+2026-09-07	0	text	nfc	True			U+0387→U+00B7 ×1
+2026-09-11	0	text	nfc	True			U+0387→U+00B7 ×2
+2026-09-16	0	text	lookalike-fixed	True	oσμὴν	οσμὴν	U+006F U+03C3 U+03BC U+1F74 U+03BD → U+03BF U+03C3 U+03BC U+1F74 U+03BD
+2026-09-16	0	text	lookalike-fixed	True	ἐiς	ἐίς	U+1F10 U+0069 U+03C2 → U+1F10 U+03AF U+03C2
+2026-09-17	1	text	nfc	True			U+0387→U+00B7 ×2, U+1F71→U+03AC ×5, U+1F73→U+03AD ×1, U+1F77→U+03AF ×5, U+1F7B→U+03CD ×2
+2026-09-20	2	text	nfc	True			U+0387→U+00B7 ×1
+2026-09-23	0	text	nfc	True			U+0387→U+00B7 ×1
+2026-09-23	1	toneLine	nfc	True			U+1F71→U+03AC ×1, U+1F79→U+03CC ×1
+2026-09-23	1	text	nfc	True			U+0387→U+00B7 ×1, U+1F71→U+03AC ×1, U+1F73→U+03AD ×1, U+1F75→U+03AE ×3, U+1F77→U+03AF ×4, U+1F79→U+03CC ×1, U+1F7B→U+03CD ×1
+2026-09-24	1	text	nfc	True			U+0387→U+00B7 ×1
+2026-09-26	0	text	nfc	True			U+0387→U+00B7 ×1
+2026-10-20	0	text	nfc	True			U+0387→U+00B7 ×1
+2026-10-26	0	text	lookalike-fixed	True	ἐv	ἐν	U+1F10 U+0076 → U+1F10 U+03BD
+2026-10-26	0	text	lookalike-fixed	True	κιvδύvοις	κινδύνοις	U+03BA U+03B9 U+0076 U+03B4 U+03CD U+0076 U+03BF U+03B9 U+03C2 → U+03BA U+03B9 U+03BD U+03B4 U+03CD U+03BD U+03BF U+03B9 U+03C2
+2026-10-26	0	text	lookalike-fixed	True	ὑπέρμαχοv	ὑπέρμαχον	U+1F51 U+03C0 U+03AD U+03C1 U+03BC U+03B1 U+03C7 U+03BF U+0076 → U+1F51 U+03C0 U+03AD U+03C1 U+03BC U+03B1 U+03C7 U+03BF U+03BD
+2026-10-26	0	text	lookalike-fixed	True	θαῤῥύvας	θαῤῥύνας	U+03B8 U+03B1 U+1FE4 U+1FE5 U+03CD U+0076 U+03B1 U+03C2 → U+03B8 U+03B1 U+1FE4 U+1FE5 U+03CD U+03BD U+03B1 U+03C2
+2026-10-28	0	text	nfc	True			U+0387→U+00B7 ×1
+2026-10-28	0	text	lookalike-fixed	True	ἀvuμνοῦμεν	ἀνυμνοῦμεν	U+1F00 U+0076 U+0075 U+03BC U+03BD U+03BF U+1FE6 U+03BC U+03B5 U+03BD → U+1F00 U+03BD U+03C5 U+03BC U+03BD U+03BF U+1FE6 U+03BC U+03B5 U+03BD
+2026-10-28	1	name	lookalike-fixed	True	στo	στο	U+03C3 U+03C4 U+006F → U+03C3 U+03C4 U+03BF
+2026-10-28	1	text	nfc	True			U+0387→U+00B7 ×1
+2026-10-31	0	text	nfc	True			U+0387→U+00B7 ×1
+2026-11-04	0	text	lookalike-fixed	True	Tὴν	Τὴν	U+0054 U+1F74 U+03BD → U+03A4 U+1F74 U+03BD
+2026-11-04	1	text	lookalike-fixed	True	Nικαίας	Νικαίας	U+004E U+03B9 U+03BA U+03B1 U+03AF U+03B1 U+03C2 → U+039D U+03B9 U+03BA U+03B1 U+03AF U+03B1 U+03C2
+2026-11-05	0	text	lookalike-fixed	True	Tὴν	Τὴν	U+0054 U+1F74 U+03BD → U+03A4 U+1F74 U+03BD
+2026-11-06	0	text	nfc	True			U+0387→U+00B7 ×1
+2026-11-08	0	text	nfc	True			U+0387→U+00B7 ×1
+2026-11-08	0	text	lookalike-fixed	True	οὐρανίωv	οὐρανίων	U+03BF U+1F50 U+03C1 U+03B1 U+03BD U+03AF U+03C9 U+0076 → U+03BF U+1F50 U+03C1 U+03B1 U+03BD U+03AF U+03C9 U+03BD
+2026-11-08	0	text	lookalike-fixed	True	δυσωποῦμεv	δυσωποῦμεν	U+03B4 U+03C5 U+03C3 U+03C9 U+03C0 U+03BF U+1FE6 U+03BC U+03B5 U+0076 → U+03B4 U+03C5 U+03C3 U+03C9 U+03C0 U+03BF U+1FE6 U+03BC U+03B5 U+03BD
+2026-11-08	0	text	lookalike-fixed	True	ἵvα	ἵνα	U+1F35 U+0076 U+03B1 → U+1F35 U+03BD U+03B1
+2026-11-08	0	text	lookalike-fixed	True	ὑμῶv	ὑμῶν	U+1F51 U+03BC U+1FF6 U+0076 → U+1F51 U+03BC U+1FF6 U+03BD
+2026-11-08	0	text	lookalike-fixed	True	πτερύγωv	πτερύγων	U+03C0 U+03C4 U+03B5 U+03C1 U+03CD U+03B3 U+03C9 U+0076 → U+03C0 U+03C4 U+03B5 U+03C1 U+03CD U+03B3 U+03C9 U+03BD
+2026-11-08	0	text	lookalike-fixed	True	φρουροῦvτες	φρουροῦντες	U+03C6 U+03C1 U+03BF U+03C5 U+03C1 U+03BF U+1FE6 U+0076 U+03C4 U+03B5 U+03C2 → U+03C6 U+03C1 U+03BF U+03C5 U+03C1 U+03BF U+1FE6 U+03BD U+03C4 U+03B5 U+03C2
+2026-11-08	0	text	lookalike-fixed	True	ἐκτεvῶς	ἐκτενῶς	U+1F10 U+03BA U+03C4 U+03B5 U+0076 U+1FF6 U+03C2 → U+1F10 U+03BA U+03C4 U+03B5 U+03BD U+1FF6 U+03C2
+2026-11-11	0	toneLine	nfc	True			U+1F71→U+03AC ×1
+2026-11-11	0	text	lookalike-fixed	True	Tρισάριθμον	Τρισάριθμον	U+0054 U+03C1 U+03B9 U+03C3 U+03AC U+03C1 U+03B9 U+03B8 U+03BC U+03BF U+03BD → U+03A4 U+03C1 U+03B9 U+03C3 U+03AC U+03C1 U+03B9 U+03B8 U+03BC U+03BF U+03BD
+2026-11-11	3	toneLine	nfc	True			U+1F71→U+03AC ×1
+2026-11-11	3	text	lookalike-fixed	True	Tρισάριθμον	Τρισάριθμον	U+0054 U+03C1 U+03B9 U+03C3 U+03AC U+03C1 U+03B9 U+03B8 U+03BC U+03BF U+03BD → U+03A4 U+03C1 U+03B9 U+03C3 U+03AC U+03C1 U+03B9 U+03B8 U+03BC U+03BF U+03BD
+2026-11-11	4	toneLine	nfc	True			U+1F71→U+03AC ×1
+2026-11-11	4	text	lookalike-fixed	True	Tρισάριθμον	Τρισάριθμον	U+0054 U+03C1 U+03B9 U+03C3 U+03AC U+03C1 U+03B9 U+03B8 U+03BC U+03BF U+03BD → U+03A4 U+03C1 U+03B9 U+03C3 U+03AC U+03C1 U+03B9 U+03B8 U+03BC U+03BF U+03BD
+2026-11-12	0	text	nfc	True			U+0387→U+00B7 ×1
+2026-11-15	0	toneLine	nfc	True			U+1F71→U+03AC ×1
+2026-11-15	0	text	lookalike-fixed	True	Tριάδος	Τριάδος	U+0054 U+03C1 U+03B9 U+03AC U+03B4 U+03BF U+03C2 → U+03A4 U+03C1 U+03B9 U+03AC U+03B4 U+03BF U+03C2
+2026-11-21	1	text	nfc	True			U+0387→U+00B7 ×4
+2026-11-22	0	text	lookalike-fixed	True	Tετρὰς	Τετρὰς	U+0054 U+03B5 U+03C4 U+03C1 U+1F70 U+03C2 → U+03A4 U+03B5 U+03C4 U+03C1 U+1F70 U+03C2
+2026-11-24	0	text	lookalike-fixed	True	Tῆς	Τῆς	U+0054 U+1FC6 U+03C2 → U+03A4 U+1FC6 U+03C2
+2026-11-25	0	text	nfc	True			U+0387→U+00B7 ×1
+2026-11-25	1	text	nfc	True			U+0387→U+00B7 ×2
+2026-11-26	1	text	nfc	True			U+1F77→U+03AF ×1
+2026-11-28	0	text	nfc	True			U+0387→U+00B7 ×1
+2026-12-02	1	toneLine	nfc	True			U+1FFD→U+00B4 ×1
+2026-12-02	1	text	nfc	True			U+0387→U+00B7 ×1
+2026-12-04	0	text	nfc	True			U+0387→U+00B7 ×1
+2026-12-05	0	text	lookalike-fixed	True	Tῶν	Τῶν	U+0054 U+1FF6 U+03BD → U+03A4 U+1FF6 U+03BD
+2026-12-06	0	text	nfc	True			U+0387→U+00B7 ×1, U+1F73→U+03AD ×1
+2026-12-07	1	toneLine	nfc	True			U+1F71→U+03AC ×1, U+1F79→U+03CC ×1
+2026-12-07	1	text	nfc	True			U+0387→U+00B7 ×1
+2026-12-09	0	text	nfc	True			U+0387→U+00B7 ×3
+2026-12-12	0	text	nfc	True			U+0387→U+00B7 ×4, U+1F71→U+03AC ×1
+2026-12-13	1	toneLine	nfc	True			U+1F75→U+03AE ×1, U+1F77→U+03AF ×1
+2026-12-13	1	text	nfc	True			U+1F71→U+03AC ×4, U+1F73→U+03AD ×5, U+1F75→U+03AE ×3, U+1F77→U+03AF ×6, U+1F79→U+03CC ×4, U+1F7B→U+03CD ×1
+2026-12-14	0	text	lookalike-fixed	True	Tὴν	Τὴν	U+0054 U+1F74 U+03BD → U+03A4 U+1F74 U+03BD
+2026-12-15	0	text	nfc	True			U+1F71→U+03AC ×2, U+1F73→U+03AD ×5, U+1F75→U+03AE ×1, U+1F77→U+03AF ×3, U+1F79→U+03CC ×2, U+1F7B→U+03CD ×3, U+1F7D→U+03CE ×1
+2026-12-17	0	text	nfc	True			U+0387→U+00B7 ×4
+2026-12-17	0	text	lookalike-fixed	True	τὸv	τὸν	U+03C4 U+1F78 U+0076 → U+03C4 U+1F78 U+03BD
+2026-12-17	0	text	lookalike-fixed	True	Αἰγίvης	Αἰγίνης	U+0391 U+1F30 U+03B3 U+03AF U+0076 U+03B7 U+03C2 → U+0391 U+1F30 U+03B3 U+03AF U+03BD U+03B7 U+03C2
+2026-12-17	0	text	lookalike-fixed	True	τὸv	τὸν	U+03C4 U+1F78 U+0076 → U+03C4 U+1F78 U+03BD
+2026-12-17	0	text	lookalike-fixed	True	τὼv	τὼν	U+03C4 U+1F7C U+0076 → U+03C4 U+1F7C U+03BD
+2026-12-17	0	text	lookalike-fixed	True	Στροφάδωv	Στροφάδων	U+03A3 U+03C4 U+03C1 U+03BF U+03C6 U+03AC U+03B4 U+03C9 U+0076 → U+03A3 U+03C4 U+03C1 U+03BF U+03C6 U+03AC U+03B4 U+03C9 U+03BD
+2026-12-17	0	text	lookalike-fixed	True	Διοvύσιοv	Διονύσιον	U+0394 U+03B9 U+03BF U+0076 U+03CD U+03C3 U+03B9 U+03BF U+0076 → U+0394 U+03B9 U+03BF U+03BD U+03CD U+03C3 U+03B9 U+03BF U+03BD
+2026-12-17	0	text	lookalike-fixed	True	τιμήσωμεv	τιμήσωμεν	U+03C4 U+03B9 U+03BC U+03AE U+03C3 U+03C9 U+03BC U+03B5 U+0076 → U+03C4 U+03B9 U+03BC U+03AE U+03C3 U+03C9 U+03BC U+03B5 U+03BD
+2026-12-17	0	text	lookalike-fixed	True	εἰλικριvῶς	εἰλικρινῶς	U+03B5 U+1F30 U+03BB U+03B9 U+03BA U+03C1 U+03B9 U+0076 U+1FF6 U+03C2 → U+03B5 U+1F30 U+03BB U+03B9 U+03BA U+03C1 U+03B9 U+03BD U+1FF6 U+03C2
+2026-12-17	0	text	lookalike-fixed	True	Tαῖς	Ταῖς	U+0054 U+03B1 U+1FD6 U+03C2 → U+03A4 U+03B1 U+1FD6 U+03C2
+2026-12-17	0	text	lookalike-fixed	True	τὴv	τὴν	U+03C4 U+1F74 U+0076 → U+03C4 U+1F74 U+03BD
+2026-12-17	0	text	lookalike-fixed	True	ἡμῖv	ἡμῖν	U+1F21 U+03BC U+1FD6 U+0076 → U+1F21 U+03BC U+1FD6 U+03BD
+2026-12-22	0	text	lookalike-fixed	True	Tῶν	Τῶν	U+0054 U+1FF6 U+03BD → U+03A4 U+1FF6 U+03BD
+2026-12-23	0	text	nfc	True			U+0387→U+00B7 ×1
+2026-12-25	0	text	nfc	True			U+0387→U+00B7 ×1
+2026-12-27	0	toneLine	nfc	True			U+1F71→U+03AC ×1
+2026-12-27	0	text	nfc	True			U+0387→U+00B7 ×1
+2026-12-28	1	text	nfc	True			U+0387→U+00B7 ×1

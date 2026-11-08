@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Large variant: 4×5 cells, room for the longest apolytikia without scrolling. -->
+<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
+    android:description="@string/widget_large_description"
+    android:initialLayout="@layout/glance_default_loading_layout"
+    android:minWidth="250dp"
+    android:minHeight="320dp"
+    android:minResizeWidth="250dp"
+    android:minResizeHeight="250dp"
+    android:maxResizeWidth="420dp"
+    android:maxResizeHeight="640dp"
+    android:targetCellWidth="4"
+    android:targetCellHeight="5"
+    android:resizeMode="vertical"
+    android:updatePeriodMillis="3600000"
+    android:widgetCategory="home_screen" />

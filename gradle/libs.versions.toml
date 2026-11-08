@@ -1,0 +1,42 @@
+[versions]
+# AGP 9.4.x is the newest line the installed Android Studio (2026.1.4) can sync.
+agp = "9.4.1"
+kotlin = "2.4.21"
+ksp = "2.3.13"
+# Compose 1.12 (BOM 2026.08+) and Lifecycle 2.11 need compileSdk 37; we stay on 36.
+composeBom = "2026.06.01"
+activityCompose = "1.13.0"
+lifecycle = "2.10.0"
+room = "2.8.5"
+glance = "1.2.0"
+junit = "4.13.2"
+orgJson = "20260814"
+
+[libraries]
+# UI: Compose + Material 3 (required by the brief); activity-compose hosts it.
+androidx-compose-bom = { group = "androidx.compose", name = "compose-bom", version.ref = "composeBom" }
+androidx-compose-ui = { group = "androidx.compose.ui", name = "ui" }
+androidx-compose-ui-tooling-preview = { group = "androidx.compose.ui", name = "ui-tooling-preview" }
+androidx-compose-ui-tooling = { group = "androidx.compose.ui", name = "ui-tooling" }
+androidx-compose-material3 = { group = "androidx.compose.material3", name = "material3" }
+# The settings (gear) icon of the tab bar.
+androidx-compose-material-icons-core = { group = "androidx.compose.material", name = "material-icons-core" }
+androidx-activity-compose = { group = "androidx.activity", name = "activity-compose", version.ref = "activityCompose" }
+# ViewModels that survive rotation, and lifecycle-aware Flow collection.
+androidx-lifecycle-viewmodel-compose = { group = "androidx.lifecycle", name = "lifecycle-viewmodel-compose", version.ref = "lifecycle" }
+androidx-lifecycle-runtime-compose = { group = "androidx.lifecycle", name = "lifecycle-runtime-compose", version.ref = "lifecycle" }
+# Storage (required by the brief).
+androidx-room-runtime = { group = "androidx.room", name = "room-runtime", version.ref = "room" }
+androidx-room-compiler = { group = "androidx.room", name = "room-compiler", version.ref = "room" }
+# Home-screen widget written in Compose style (required by the brief).
+androidx-glance-appwidget = { group = "androidx.glance", name = "glance-appwidget", version.ref = "glance" }
+# Tests only. org.json is built into Android but stubbed in JVM unit tests.
+junit = { group = "junit", name = "junit", version.ref = "junit" }
+org-json = { group = "org.json", name = "json", version.ref = "orgJson" }
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
+# Declared only to pin the Kotlin version AGP's built-in Kotlin support uses.
+kotlin-android = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
+kotlin-compose = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
+ksp = { id = "com.google.devtools.ksp", version.ref = "ksp" }
