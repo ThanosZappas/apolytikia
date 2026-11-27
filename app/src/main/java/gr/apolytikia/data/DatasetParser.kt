@@ -8,6 +8,8 @@ data class ParsedDataset(
     val dayCount: Int,
     val hymns: List<HymnEntity>,
     val feasts: List<FeastEntity> = emptyList(),
+    /** Built from an earlier year until saint.gr serves this one (scraper/provisional_year.py). */
+    val provisional: Boolean = false,
 )
 
 /** Parses one year file written by scraper/build.py (schemaVersion 1). */
@@ -47,6 +49,6 @@ object DatasetParser {
             val date = LocalDate.of(year, feast.getInt("month"), feast.getInt("day"))
             FeastEntity(year, date.monthValue, date.dayOfMonth, feast.getString("name"))
         }
-        return ParsedDataset(year, days.length(), hymns, feasts)
+        return ParsedDataset(year, days.length(), hymns, feasts, root.optBoolean("provisional", false))
     }
 }

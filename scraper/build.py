@@ -28,6 +28,8 @@ SCHEMA_VERSION = 1
 FEAST_CALENDARS = ("calendardodekaorto", "calendardespotikes", "calendartheomitorikes")
 # Hymns the site lists under the wrong saint; reviewed by hand.
 EXCLUSIONS = Path(__file__).resolve().parent / "exclusions.json"
+# Field corrections for errors on the site (e.g. a wrong tone); reviewed by hand.
+CORRECTIONS = Path(__file__).resolve().parent / "corrections.json"
 # Joins the names of saints that share one hymn on the same day.
 NAME_SEPARATOR = " · "
 
@@ -90,6 +92,18 @@ def apply_exclusions(d, hymns, exclusions, used, actions):
     return kept
 
 
+def apply_corrections(d, hymns, corrections, used, actions):
+    """Replace a field's exact text with the corrected text; only when it still reads as recorded."""
+    for hymn in hymns:
+        for i, c in enumerate(corrections):
+            if c["monthDay"] == f"{d:%m-%d}" and c["link"] == hymn["link"] and hymn.get(c["field"]) == c["from"]:
+                hymn[c["field"]] = c["to"]
+                used.add(i)
+                actions.append({"date": d.isoformat(), "action": "corrected", "order": hymn["order"],
+                                "name": hymn["name"], "detail": f'{c["field"]}: {c["from"]} → {c["to"]} ({c["reason"]})'})
+    return hymns
+
+
 def merge_identical(d, hymns, actions):
     """Keep the first copy of each text, joining the names of later copies onto it."""
     merged, names = [], []
@@ -121,7 +135,8 @@ def dates_of(year):
 def build(year, offline=False, limit=None, data_dir=REPO / "data"):
     fetcher = Fetcher(data_dir / "cache" / str(year), offline=offline)
     exclusions = json.loads(EXCLUSIONS.read_text(encoding="utf-8"))
-    used_exclusions, actions = set(), []
+    corrections = json.loads(CORRECTIONS.read_text(encoding="utf-8"))
+    used_exclusions, used_corrections, actions = set(), set(), []
     days, findings = [], []
     for i, d in enumerate(dates_of(year)):
         if limit is not None and i >= limit:
@@ -138,6 +153,7 @@ def build(year, offline=False, limit=None, data_dir=REPO / "data"):
             hymn["link"] = raw.link
             hymns.append(hymn)
         hymns = apply_exclusions(d, hymns, exclusions, used_exclusions, actions)
+        hymns = apply_corrections(d, hymns, corrections, used_corrections, actions)
         hymns = merge_identical(d, hymns, actions)
         for order, hymn in enumerate(hymns):
             hymn["order"] = order
@@ -164,7 +180,8 @@ def build(year, offline=False, limit=None, data_dir=REPO / "data"):
         json.dumps(dataset, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     (reports / f"{year}.md").write_text(
         build_report(year, days, findings, generated_at, feasts, actions,
-                     [x for i, x in enumerate(exclusions) if i not in used_exclusions]),
+                     [x for i, x in enumerate(exclusions) if i not in used_exclusions],
+                     [x for i, x in enumerate(corrections) if i not in used_corrections]),
         encoding="utf-8")
     with open(reports / f"{year}-hygiene.tsv", "w", encoding="utf-8", newline="") as f:
         writer = csv.writer(f, delimiter="\t", lineterminator="\n")

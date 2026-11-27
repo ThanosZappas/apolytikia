@@ -34,6 +34,11 @@ class DatasetParserTest {
     @Test fun `files without a feast list still parse`() =
         assertEquals(emptyList<FeastEntity>(), DatasetParser.parse(sample).feasts)
 
+    @Test fun `provisional flag is optional`() {
+        assertEquals(false, DatasetParser.parse(sample).provisional)
+        assertEquals(true, DatasetParser.parse(sample.replace("\"year\": 2026,", "\"year\": 2026, \"provisional\": true,")).provisional)
+    }
+
     @Test fun `rejects an unknown schema`() {
         assertThrows(IllegalArgumentException::class.java) {
             DatasetParser.parse(sample.replace("\"schemaVersion\": 1", "\"schemaVersion\": 2"))
@@ -62,5 +67,18 @@ class DatasetParserTest {
         assertEquals(22, parsed.feasts.size)
         assertTrue(FeastEntity(2026, 12, 25, "Η κατά σάρκα γέννησις του Κυρίου Ιησού Χριστού") in parsed.feasts)
         assertTrue(parsed.feasts.any { it.month == 4 && it.day == 12 }) // Pascha 2026
+    }
+
+    /** The provisional 2027 file from scraper/provisional_year.py: movable feasts follow Pascha 2027. */
+    @Test fun `bundled provisional 2027 data`() {
+        val parsed = DatasetParser.parse(File("../data/2027.json").readText())
+        assertEquals(2027, parsed.year)
+        assertTrue(parsed.provisional)
+        assertEquals(365, parsed.dayCount)
+        assertEquals("ΑΓΙΟ ΠΑΣΧΑ", parsed.hymns.first { it.month == 5 && it.day == 2 }.name)
+        assertEquals("Κυριακή των Βαΐων", parsed.hymns.first { it.month == 4 && it.day == 25 }.name)
+        assertTrue(parsed.hymns.first { it.month == 5 && it.day == 3 }.name.startsWith("Άγιος Γεώργιος"))
+        assertTrue(parsed.hymns.none { it.month == 4 && it.day == 12 && it.name == "ΑΓΙΟ ΠΑΣΧΑ" })
+        assertTrue(parsed.feasts.any { it.month == 5 && it.day == 2 })
     }
 }

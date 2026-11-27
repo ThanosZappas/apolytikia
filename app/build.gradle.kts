@@ -14,8 +14,8 @@ android {
         applicationId = "gr.apolytikia"
         minSdk = 29
         targetSdk = 36
-        versionCode = 1
-        versionName = "1.0.0"
+        versionCode = 4
+        versionName = "1.3.0"
     }
 
     // Release signing: keystore.properties (not in git) next to settings.gradle.kts, e.g.

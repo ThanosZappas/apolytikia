@@ -22,7 +22,7 @@ class HymnImporter(private val assets: AssetManager, private val dao: HymnDao) {
             if (imported[year]?.checksum == checksum) continue
             val parsed = DatasetParser.parse(bytes.decodeToString())
             check(parsed.year == year) { "$name contains year ${parsed.year}" }
-            dao.replaceYear(DatasetEntity(year, checksum, parsed.hymns.size), parsed.hymns, parsed.feasts)
+            dao.replaceYear(DatasetEntity(year, checksum, parsed.hymns.size, parsed.provisional), parsed.hymns, parsed.feasts)
         }
         dao.keepOnlyYears(bundledYears)
     }

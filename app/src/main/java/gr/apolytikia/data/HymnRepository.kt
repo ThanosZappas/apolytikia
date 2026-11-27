@@ -12,6 +12,9 @@ class HymnRepository(private val dao: HymnDao) {
     /** Years that have bundled data, ascending. Empty until the first import finishes. */
     val availableYears: Flow<List<Int>> = dao.years()
 
+    /** Years whose data is provisional (built from an earlier year). */
+    val provisionalYears: Flow<Set<Int>> = dao.provisionalYears().map { it.toSet() }
+
     /** The great feasts of [month] (dates only). */
     fun feastDays(month: YearMonth): Flow<Set<LocalDate>> =
         dao.feastsIn(month.year, month.monthValue).map { rows -> rows.map { LocalDate.of(it.year, it.month, it.day) }.toSet() }

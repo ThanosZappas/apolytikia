@@ -38,7 +38,8 @@ def _has_breathing(text):
     return "̓" in decomposed or "̔" in decomposed
 
 
-def build_report(year, days, findings, generated_at, feasts=(), actions=(), unused_exclusions=()):
+def build_report(year, days, findings, generated_at, feasts=(), actions=(), unused_exclusions=(),
+                 unused_corrections=()):
     """days: [{date, hymns:[{order,name,toneLine,text,link}], warnings:[...]}]
     findings: [{date, order, field, kind, before, after, detail, changed}]
     feasts: [(name, link, date)] from saint.gr's feast calendars
@@ -85,6 +86,16 @@ def build_report(year, days, findings, generated_at, feasts=(), actions=(), unus
         "Exclusion rules that matched nothing",
         [(x["monthDay"], x["link"], x["textStartsWith"]) for x in unused_exclusions],
         ["Month-day", "Link", "Text starts"],
+    )
+    section(
+        "Corrections applied (scraper/corrections.json)",
+        [(a["date"], a["order"], a["name"], a["detail"]) for a in actions if a["action"] == "corrected"],
+        ["Date", "#", "Name", "Change"],
+    )
+    section(
+        "Correction rules that matched nothing (the site may have fixed it)",
+        [(x["monthDay"], x["link"], x["field"], x["from"]) for x in unused_corrections],
+        ["Month-day", "Link", "Field", "Expected text"],
     )
     section(
         "Identical texts on the same day, merged into the first copy",

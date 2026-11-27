@@ -8,10 +8,12 @@
     <string name="loading">Φόρτωση…</string>
     <string name="no_data_for_year">Δεν υπάρχουν δεδομένα για το %1$d. Ενημερώστε την εφαρμογή.</string>
     <string name="no_hymn_for_day">Δεν υπάρχει απολυτίκιο για αυτή την ημέρα.</string>
+    <string name="provisional_year">Προσωρινά στοιχεία από το ημερολόγιο του %1$d· οι κινητές εορτές μετακινήθηκαν με το Πάσχα.</string>
     <string name="fewer_hymns">Απόκρυψη</string>
     <string name="widget_description">Το απολυτίκιο της ημέρας</string>
-    <string name="widget_large_label">Απολυτίκιο (μεγάλο)</string>
-    <string name="widget_large_description">Το απολυτίκιο της ημέρας, μεγάλο μέγεθος</string>
+    <string name="widget_label">Απολυτίκιο (προσαρμόσιμο)</string>
+    <string name="widget_large_label">Απολυτίκιο 5×5</string>
+    <string name="widget_5x4_label">Απολυτίκιο 5×4</string>
     <plurals name="more_hymns">
         <item quantity="one">Ακόμη %1$d απολυτίκιο</item>
         <item quantity="other">Ακόμη %1$d απολυτίκια</item>

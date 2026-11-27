@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Large variant: 4×5 cells, room for the longest apolytikia without scrolling. -->
+<!-- Starts at 5×5 cells (on launchers with fewer columns it is fitted to the grid); resizable. -->
 <appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
-    android:description="@string/widget_large_description"
+    android:description="@string/widget_description"
     android:initialLayout="@layout/glance_default_loading_layout"
-    android:minWidth="250dp"
+    android:minWidth="320dp"
     android:minHeight="320dp"
-    android:minResizeWidth="250dp"
-    android:minResizeHeight="250dp"
-    android:maxResizeWidth="420dp"
-    android:maxResizeHeight="640dp"
-    android:targetCellWidth="4"
+    android:minResizeWidth="180dp"
+    android:minResizeHeight="180dp"
+    android:maxResizeWidth="640dp"
+    android:maxResizeHeight="760dp"
+    android:targetCellWidth="5"
     android:targetCellHeight="5"
-    android:resizeMode="vertical"
+    android:resizeMode="horizontal|vertical"
     android:updatePeriodMillis="3600000"
     android:widgetCategory="home_screen" />

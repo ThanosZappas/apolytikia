@@ -20,3 +20,6 @@ __pycache__/
 /keystore.properties
 *.jks
 *.keystore
+
+# APKs built for sharing
+/dist/

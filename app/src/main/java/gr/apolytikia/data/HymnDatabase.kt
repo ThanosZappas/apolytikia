@@ -37,6 +37,7 @@ data class DatasetEntity(
     @PrimaryKey val year: Int,
     val checksum: Long,
     val hymnCount: Int,
+    val provisional: Boolean = false,
 )
 
 @Dao
@@ -52,6 +53,9 @@ abstract class HymnDao {
 
     @Query("SELECT year FROM dataset ORDER BY year")
     abstract fun years(): Flow<List<Int>>
+
+    @Query("SELECT year FROM dataset WHERE provisional")
+    abstract fun provisionalYears(): Flow<List<Int>>
 
     @Query("SELECT * FROM dataset")
     abstract suspend fun datasets(): List<DatasetEntity>
@@ -97,7 +101,7 @@ abstract class HymnDao {
     }
 }
 
-@Database(entities = [HymnEntity::class, DatasetEntity::class, FeastEntity::class], version = 2, exportSchema = false)
+@Database(entities = [HymnEntity::class, DatasetEntity::class, FeastEntity::class], version = 3, exportSchema = false)
 abstract class HymnDatabase : RoomDatabase() {
     abstract fun hymnDao(): HymnDao
 }

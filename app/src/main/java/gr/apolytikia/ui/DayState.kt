@@ -13,8 +13,8 @@ import java.time.LocalDate
 sealed interface DayState {
     data object Loading : DayState
     data class NoDataForYear(val date: LocalDate) : DayState
-    /** [feast]: the name of the great feast on this date, if any. */
-    data class Loaded(val date: LocalDate, val hymns: List<Hymn>, val feast: String? = null) : DayState
+    /** [feast]: the name of the great feast on this date, if any; [provisional]: the year's data is provisional. */
+    data class Loaded(val date: LocalDate, val hymns: List<Hymn>, val feast: String? = null, val provisional: Boolean = false) : DayState
 }
 
 /** The hymns of each date [dates] emits, once the bundled data is ready. */
@@ -25,8 +25,8 @@ fun dayStates(dates: Flow<LocalDate>, dataReady: Flow<Boolean>, repository: Hymn
             when {
                 !ready -> flowOf(DayState.Loading)
                 date.year !in years -> flowOf(DayState.NoDataForYear(date))
-                else -> combine(repository.hymnsOn(date), repository.feastOn(date)) { hymns, feast ->
-                    DayState.Loaded(date, hymns, feast)
+                else -> combine(repository.hymnsOn(date), repository.feastOn(date), repository.provisionalYears) { hymns, feast, provisional ->
+                    DayState.Loaded(date, hymns, feast, date.year in provisional)
                 }
             }
         }

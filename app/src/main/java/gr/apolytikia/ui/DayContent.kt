@@ -85,6 +85,12 @@ fun DayContent(state: DayState, modifier: Modifier = Modifier, onSwipe: ((Int) -
             } else {
                 Hymns(state.date, state.hymns)
             }
+            if (state.provisional) {
+                Text(stringResource(R.string.provisional_year, state.date.year - 1),
+                    style = MaterialTheme.typography.bodySmall.copy(fontStyle = FontStyle.Italic),
+                    color = MaterialTheme.colorScheme.onSurfaceVariant, textAlign = TextAlign.Center,
+                    modifier = Modifier.fillMaxWidth().padding(top = 16.dp))
+            }
         }
     }
 }

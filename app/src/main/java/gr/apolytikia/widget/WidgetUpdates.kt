@@ -58,8 +58,8 @@ object WidgetUpdates {
 }
 
 /**
- * The widget provider registered with the launcher. No cancel on removal: the two sizes share
- * one alarm, and [WidgetUpdates.refresh] drops it once no widget of either size is left.
+ * The freely resizable widget. No cancel on removal: all sizes share
+ * one alarm, and [WidgetUpdates.refresh] drops it once no widget of any size is left.
  */
 class HymnWidgetReceiver : GlanceAppWidgetReceiver() {
     override val glanceAppWidget: GlanceAppWidget = HymnWidget()
@@ -70,8 +70,18 @@ class HymnWidgetReceiver : GlanceAppWidgetReceiver() {
     }
 }
 
-/** Same widget, registered a second time with a larger default size (4×5). */
+/** Same widget, registered again with a 5×5 starting size (class name kept so placed widgets survive). */
 class HymnWidgetLargeReceiver : GlanceAppWidgetReceiver() {
+    override val glanceAppWidget: GlanceAppWidget = HymnWidget()
+
+    override fun onEnabled(context: Context) {
+        super.onEnabled(context)
+        WidgetUpdates.scheduleNextRollover(context)
+    }
+}
+
+/** Same widget, registered again with a 5×4 starting size. */
+class HymnWidget5x4Receiver : GlanceAppWidgetReceiver() {
     override val glanceAppWidget: GlanceAppWidget = HymnWidget()
 
     override fun onEnabled(context: Context) {

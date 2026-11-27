@@ -1,7 +1,7 @@
 import unittest
 from datetime import date
 
-from build import (NAME_SEPARATOR, DateMismatch, apply_exclusions, check_page_date,
+from build import (NAME_SEPARATOR, DateMismatch, apply_corrections, apply_exclusions, check_page_date,
                    merge_identical)
 
 TEXT_JOINT = "Τῶν Ἀγγέλων τὸν βίον ἐν σαρκὶ μιμησάμενοι"
@@ -38,6 +38,26 @@ class ExclusionTest(unittest.TestCase):
         used, actions = set(), []
         self.assertEqual(apply_exclusions(DAY, hymns, self.RULES, used, actions), hymns)
         self.assertEqual(apply_exclusions(date(2026, 6, 13), hymns, self.RULES, used, actions), hymns)
+        self.assertEqual((used, actions), (set(), []))
+
+
+class CorrectionTest(unittest.TestCase):
+    RULE = [{"monthDay": "06-12", "link": "/1/saint.aspx", "field": "toneLine",
+             "from": "Ἦχος α’. Θείας πίστεως.", "to": "Ἦχος γ’. Θείας πίστεως.", "reason": "tone 3"}]
+
+    def test_field_is_corrected_and_logged(self):
+        used, actions = set(), []
+        hymns = apply_corrections(DAY, [hymn(0, "Α", TEXT_JOINT, tone="Ἦχος α’. Θείας πίστεως.")],
+                                  self.RULE, used, actions)
+        self.assertEqual(hymns[0]["toneLine"], "Ἦχος γ’. Θείας πίστεως.")
+        self.assertEqual(used, {0})
+        self.assertEqual(actions[0]["action"], "corrected")
+
+    def test_text_that_no_longer_matches_is_left_alone(self):
+        used, actions = set(), []
+        hymns = apply_corrections(DAY, [hymn(0, "Α", TEXT_JOINT, tone="Ἦχος γ’. Θείας πίστεως.")],
+                                  self.RULE, used, actions)
+        self.assertEqual(hymns[0]["toneLine"], "Ἦχος γ’. Θείας πίστεως.")
         self.assertEqual((used, actions), (set(), []))
 
 
